@@ -6,6 +6,8 @@ The project is a hobby one. Two wristbands, each with a vibration motor, buzz in
 
 It is an example of a testing pattern, not a product and not a mature test suite. It doesn't flash anything.
 
+Write-up: [Testing firmware logic on a laptop with a port](https://unlicensedthought.com/writing/testing-firmware-logic-on-a-laptop-with-a-port/)
+
 ## The problem
 
 Most firmware bugs live in logic: timing windows, state machines, retry counters, sequence numbers that wrap. They don't live in the peripherals. But if that logic calls `millis()`, `esp_now_send()` and `digitalWrite()` directly, you can only test it by flashing a board and watching an LED.
